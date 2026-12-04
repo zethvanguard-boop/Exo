@@ -14,7 +14,7 @@ jobs:
           wget -q https://services.gradle.org/distributions/gradle-8.5-bin.zip
           unzip -q gradle-8.5-bin.zip
           echo "$PWD/gradle-8.5/bin" >> $GITHUB_PATH
-      - run: unzip -o project.zip -d mod
+      - run: unzip -o project_1.zip -d mod
       - run: cd mod && gradle build --no-daemon
       - uses: actions/upload-artifact@v4
         with:
