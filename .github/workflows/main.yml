@@ -19,5 +19,5 @@ jobs:
       - run: cd mod && gradle build --no-daemon
       - uses: actions/upload-artifact@v4
         with:
-          name: firefragments-jar
+          name: oathbreaker-jar
           path: mod/build/libs/*.jar
